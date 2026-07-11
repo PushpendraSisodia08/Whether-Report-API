@@ -23,27 +23,27 @@ if response.status_code == 200:
     print("5) wind speed")
     print("6) description")
 
-    choice = input("\nEnter the data you want (comma separated): ")
+    choice = input("\nEnter the numbers of the data you want (comma separated): ")
 
-    selected = [item.strip().lower() for item in choice.split(",")]
+    selected = [item.strip() for item in choice.split(",")]
 
     for item in selected:
-        if item == "temperature":
+        if item == "1":
             print(f"Temperature in {cityname} is : {data['main']['temp']}°C")
 
-        elif item == "feels like":
+        elif item == "2":
             print(f"Feels Like in {cityname} is : {data['main']['feels_like']}°C")
 
-        elif item == "humidity":
+        elif item == "3":
             print(f"Humidity in {cityname} is : {data['main']['humidity']}%")
 
-        elif item == "pressure":
+        elif item == "4":
             print(f"Pressure in {cityname} is : {data['main']['pressure']} hPa")
 
-        elif item == "wind speed":
+        elif item == "5":
             print(f"Wind Speed in {cityname} is : {data['wind']['speed']} m/s")
 
-        elif item == "description":
+        elif item == "6":
             print(f"Weather in {cityname} is: {data['weather'][0]['description']}")
 
         else:
